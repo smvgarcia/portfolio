@@ -1,0 +1,2 @@
+# Pinned so a new release can't change the site unexpectedly.
+zensical==0.1.5

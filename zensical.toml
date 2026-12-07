@@ -1,0 +1,65 @@
+[project]
+site_name = "Sara M. Volk de Garcia, PhD: Documentation Portfolio"
+site_description = "Technical writing portfolio: Case studies in developer documentation, docs-as-code, and AI-assisted verification"
+site_author = "Sara M. Volk de Garcia"
+# TODO: replace with the onrender.com URL Render assigns 
+site_url = "https://YOUR-SITE.onrender.com/"
+copyright = "Copyright &copy; 2026 Sara M. Volk de Garcia. All rights reserved."
+
+# Render's publish directory must match site_dir.
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+
+nav = [
+  { "Home" = "index.md" },
+  { "Case studies" = [
+    { "Frontend Framework workshop" = "frontend-framework-workshop.md" },
+    { "Helm deployment guide" = "helm-deployment-guide.md" },
+    { "Helm image-tag audit" = "helm-image-tag-audit.md" },
+    { "Workspace onboarding" = "workspace-onboarding.md" },
+    { "Access control guide" = "access-control-guide.md" },
+    { "Docs strategy and audit" = "docs-strategy-audit.md" },
+    { "Nextflow and Direct Pay" = "nextflow-direct-pay.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+favicon = "img/favicon.svg"
+logo = "img/favicon.svg"
+features = [
+  "content.code.copy",       # copy button on code blocks
+  "navigation.footer",       # previous/next links between case studies
+  "navigation.instant",      # fast page loads without full reloads
+  "navigation.sections",     # shows "Case studies" as a sidebar section
+  "navigation.top",          # back-to-top button on long pages
+  "navigation.tracking",     # URL follows the heading you're reading
+  "search.highlight",        # highlights search terms on the result page
+]
+
+[[project.theme.palette]]
+primary = "red"
+accent = "amber"
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+primary = "red"
+accent = "amber"
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {} 
+attr_list = {} 
+md_in_html = {} 
+toc.permalink = true 
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {} 
+pymdownx.blocks.caption = {}
