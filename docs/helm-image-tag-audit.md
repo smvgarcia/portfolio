@@ -10,7 +10,7 @@
 
 Default image tags in Gen3's Helm sub-charts drift away from main/master. Emergency fixes tend to stay in place after the emergency, and new services often start on development tags. A second hazard hides in `values.yaml`: when Helm parses it, an unquoted version number becomes a float, so `2026.10` becomes `2026.1`.
 
-**Audience.** 
+## **Audience.** 
 
 The CTDS team, and Gen3 community members who audit their own Helm charts.
 
