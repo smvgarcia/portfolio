@@ -21,7 +21,7 @@ I started from a one-page example deployment written by PE, with the core comman
 - two paths throughout: deploying to localhost without SSL, or to a host domain with SSL
 - a local Kubernetes cluster in Docker, using Kind, with prerequisites
 - an ingress controller and a TLS certificate obtained through a DNS challenge, including how to confirm the DNS record is live
-- a minimal `values.yaml` with only a hostname and the certificate, showing that the chart's defaults handle the rest
+- a minimal `values.yaml` with only a hostname and the certificate, showcasing how the chart's defaults handle the rest
 - deploying with Helm and monitoring with K9s, including fixing pods stuck in Pending
 - customizing the deployment afterward, such as mock authentication for development
 
