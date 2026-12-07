@@ -24,7 +24,7 @@ A Python CLI tool I specified and built with AI, which I used to produce a 48-fi
 I turned a welcome page in one restricted workspace into a standard practice, then helped separate the example notebooks from the image so updates no longer need an image build.
 
 **[Access control in Gen3](access-control-guide.md)**  
-Gen3's first end-to-end guide to how access control works across its microservices, now the model for where Gen3's docs are headed.
+Gen3's first end-to-end guide to how access control works across its microservices, now a possible model for where Gen3's docs are headed.
 
 **[Gen3 docs strategy and audit](docs-strategy-audit.md)**  
 A proposed role for Gen3's docs site, and an AI-assisted audit of the site against it: 101 findings, with all 25 top-priority ones checked against the source.
