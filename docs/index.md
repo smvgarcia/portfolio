@@ -30,7 +30,7 @@ Gen3's first end-to-end guide to how access control works across its microservic
 A proposed role for Gen3's docs site, and an AI-assisted audit of the site against it: 101 findings, with all 25 top-priority ones checked against the source.
 
 **[Nextflow workflows and Direct Pay billing launch docs](nextflow-direct-pay.md)**  
-User docs, internal runbooks, and customer communications for two launches in a FedRAMP Moderate environment, including documentation work that surfaced product gaps before users hit them.  
+User docs, internal runbooks, and customer communications for two launches in a FedRAMP Moderate environment, including documentation work that recognized product gaps before users hit them.  
 
 ---
 
