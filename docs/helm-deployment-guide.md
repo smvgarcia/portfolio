@@ -1,4 +1,4 @@
-# Minimal local deployment of Gen3 with H
+# Minimal local deployment of Gen3 with Helm
 
 ---
 
