@@ -2,8 +2,7 @@
 site_name = "Sara M. Volk de Garcia, PhD: Documentation Portfolio"
 site_description = "Technical writing portfolio: Case studies in developer documentation, docs-as-code, and AI-assisted verification"
 site_author = "Sara M. Volk de Garcia"
-# TODO: replace with the onrender.com URL Render assigns 
-site_url = "https://YOUR-SITE.onrender.com/"
+site_url = "https://portfolio-ni15.onrender.com/"
 copyright = "Copyright &copy; 2026 Sara M. Volk de Garcia. All rights reserved."
 
 # Render's publish directory must match site_dir.
