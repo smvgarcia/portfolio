@@ -2,7 +2,7 @@
 
 ---
 
-*In-product onboarding, container images, GitOps • 2024–2026 • [Welcome notebook](https://github.com/uc-cdis/containers/blob/master/HEAL-notebooks/generic_rkernel/heal-welcome.ipynb) • [Example notebooks repo](https://github.com/uc-cdis/heal-notebooks)*
+*In-product onboarding pages, welcome notebook • 2024–2026 • [Welcome notebook](https://github.com/uc-cdis/containers/blob/master/HEAL-notebooks/generic_rkernel/heal-welcome.ipynb) • [Example notebooks repo](https://github.com/uc-cdis/heal-notebooks)*
 
 ---
 
