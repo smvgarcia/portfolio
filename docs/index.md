@@ -50,4 +50,4 @@ I'm the main contributor from the User Services team in the community Slack chan
 
 - **An external user's bug report:** in [heal-platform-sdk #38](https://github.com/uc-cdis/heal-platform-sdk/issues/38), I acknowledged the report and later explained the design behind it, with a link to the standard it follows.
 - **Community meetings:** I took [minutes](https://github.com/uc-cdis/gen3-community/tree/master/CSOC_Working_Group_items) for the monthly CSOC working group from December 2024 to October 2026, where Gen3 operators from several institutions shared updates and gave feedback on tools such as the `gen3-admin` portal.
-- **Reviews:** my team discusses most PRs in Slack, so few of my reviews live on GitHub However, [this comment on gen3-helm #698](https://github.com/uc-cdis/gen3-helm/pull/698) is a representative example.
+- **Reviews:** my team discusses most PRs in Slack, so few of my reviews live on GitHub. However, [this comment on gen3-helm #698](https://github.com/uc-cdis/gen3-helm/pull/698) is a representative example.
