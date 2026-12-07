@@ -8,7 +8,7 @@
 
 ## **Problem.** 
 
-When Gen3 moved from its older cloud-automation tooling to Helm charts, the new Helm docs created by our Platform Engineering team gave engineers a strong foundation, but there wasn't yet a simple path for someone deploying Gen3 for the first time. That path mattered because of Helm's biggest advantage: cloud-automation made you choose every value yourself, but Gen3's Helm charts come with sensible defaults, so a minimal configuration should be enough to reach a working deployment, but no one had demonstrated that yet.
+When Gen3 moved from its older cloud-automation tooling to Helm charts, the new Helm docs created by our Platform Engineering team gave engineers a strong foundation, but there wasn't yet a simple path for someone deploying Gen3 for the first time. That path mattered because of Helm's biggest advantage: cloud-automation made you choose every value yourself, but Gen3's Helm charts come with sensible defaults. So a minimal configuration should be enough to reach a working deployment -- but no one had demonstrated that yet.
 
 ## **Audience.** 
 
