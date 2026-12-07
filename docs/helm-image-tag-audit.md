@@ -2,7 +2,7 @@
 
 ---
 
-*Python CLI tool and agent skill • 2026 • [Repo](https://github.com/smvgarcia/gen3-helm-tools) • [PR #767](https://github.com/uc-cdis/gen3-helm/pull/767)*
+*Python CLI tool, CLI reference, agent skill • 2026 • [Repo](https://github.com/smvgarcia/gen3-helm-tools) • [PR #767](https://github.com/uc-cdis/gen3-helm/pull/767)*
 
 ---
 
