@@ -20,7 +20,7 @@ The Nextflow feature is now being phased out. It became the foundation for Gen3'
 
 Direct Pay let researchers fund workspaces with a credit card, through a flow that crossed two organizations: CTDS ran the platform, and the Open Commons Consortium (OCC) handled billing. I wrote the user documentation for it, and an internal map of the full flow, from the account request through billing, usage tracking, and shutdown, including where each step crossed between organizations and systems.
 
-Mapping the flow surfaced gaps before users hit them. Workspaces didn't yet shut down when funds ran out, and users couldn't yet launch a workspace under a specific pay model. I flagged both for the product team, and the automatic shutdown has since been built. The map also showed that usage data could lag actual spending by up to about 32 hours.
+Mapping the flow identified gaps before users hit them. Workspaces didn't yet shut down when funds ran out, and users couldn't yet launch a workspace under a specific pay model. I flagged both for the product team, and the automatic shutdown has since been built. The map also showed that usage data could lag actual spending by up to about 32 hours.
 
 I also wrote the six-email sequence the two organizations send as an account moves from activation to the 90% soft limit and the 100% hard limit, with who sends each message and who's copied. The messages explain plainly what happens to a user's workspace and data at each stage, and what they can do about it.
 
