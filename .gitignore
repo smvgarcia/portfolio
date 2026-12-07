@@ -1,0 +1,15 @@
+# Zensical build output & cache
+site/
+.cache/
+
+# Python environment & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
