@@ -2,7 +2,7 @@
 
 ---
 
-*Architecture guide • 2026 • [Guide](https://docs.gen3.org/blog/2026/05/04/access-control-in-gen3/)*
+*Conceptual guide • 2026 • [Guide](https://docs.gen3.org/blog/2026/05/04/access-control-in-gen3/)*
 
 ---
 
