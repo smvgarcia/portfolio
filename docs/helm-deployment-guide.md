@@ -2,7 +2,7 @@
 
 ---
 
-*Operator guide • Fall 2024 • [Live page](https://docs.gen3.org/gen3-resources/operator-guide/helm/helm-deploy-example/) • [Original PR](https://github.com/uc-cdis/gen3.org/pull/276)*
+*Operator quickstart • Fall 2024 • [Live page](https://docs.gen3.org/gen3-resources/operator-guide/helm/helm-deploy-example/) • [Original PR](https://github.com/uc-cdis/gen3.org/pull/276)*
 
 ---
 
