@@ -1,6 +1,10 @@
 # Nextflow workflows and Direct Pay billing launch docs
 
+---
+
 *User docs, internal runbooks, and customer communications for two launches • FedRAMP Moderate environment • 2023–2024 • [Nextflow user guide](https://uc-cdis.github.io/BRH-documentation/nextflow-getting-started/) • [Workspace accounts and Direct Pay](https://uc-cdis.github.io/BRH-documentation/13-workspace_accounts/)*
+
+---
 
 ## Nextflow workflows  
 
@@ -9,6 +13,8 @@ I wrote the original user and internal engineering documentation for configuring
 Because researchers could run their own containers, every image had to pass a security scan before use. I ran that vetting process and wrote the internal runbooks for it: verifying each user, issuing short-lived credentials to upload to a staging registry, and sending either the approved image's location or the vulnerability report, using standard message templates. I also mapped which team owned each step, from onboarding through cost tracking, and raised an open compliance question: how long approved images should persist, given the 30-day deadline for fixing high and medium vulnerabilities.
 
 The Nextflow feature is now being phased out. It became the foundation for Gen3's newer workflow service, built on Funnel and the GA4GH Task Execution Service (TES) standard.
+
+---
 
 ## Direct Pay billing
 
