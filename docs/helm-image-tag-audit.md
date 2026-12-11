@@ -36,7 +36,7 @@ PR #767 was merged on December 2, 2026, and will be included in the next Gen3 re
 
 ## **How I build tools like this.** 
 
-I turned how I work into agent skills, published in my [agent-skills repo](). They share conventions documented in its [CONTRIBUTING.md](), adapted from three sources:  
+I turned how I work into agent skills, published in my [agent-skills repo](https://github.com/smvgarcia/agent-skills). They share conventions documented in its [CONTRIBUTING.md](https://github.com/smvgarcia/agent-skills/blob/main/CONTRIBUTING.md), adapted from three sources:  
 
 * The open [Agent Skills format](https://agentskills.io/specification): the folder structure and frontmatter fields  
 * Render's article [Your docs are now an API](https://render.com/articles/your-docs-are-now-an-api-writing-for-coding-agents-not-just-humans#agent-skills-files-task-level-contracts) and Render's [skills repo](https://github.com/render-oss/skills): each skill is a task-level contract, one task per skill, with its parameters, ordering, verification, and failure recovery in one self-contained file, plus the section names and trigger terms  
@@ -47,6 +47,3 @@ I added my own conventions on top: a Parameters table with a source and a fallba
 * [`efficient-tool-builder`](https://github.com/smvgarcia/agent-skills/tree/main/efficient-tool-builder) is the workflow I used to build this tool. It keeps AI-assisted building fast and inexpensive: it settles requirements in one round, builds every feature before any review, and sets the depth of verification up front, from a lint and one run against real data up to reinjecting known bugs to prove the tests catch them.  
 * [`ai-tool-security-review`](https://github.com/smvgarcia/agent-skills/tree/main/ai-tool-security-review) came out of hardening this tool after I moved it to a standalone repo. It reviews the security of a small AI-built tool for a maintainer who isn't a developer, and helps describe the AI's role and the security work honestly.  
 * [`skill-authoring-workflow`](https://github.com/smvgarcia/agent-skills/tree/main/skill-authoring-workflow) guides an author through creating or updating a skill, the way the skills in this repo were made.  
-
-
-I wrote the workflow I used as an agent skill, [`efficient-tool-builder`](https://github.com/smvgarcia/agent-skills/tree/main/efficient-tool-builder), to keep AI-assisted building fast and inexpensive. It settles requirements in one round, builds every feature before any review, and sets the depth of verification up front, from a lint and one run against real data up to reinjecting known bugs to prove the tests catch them. 
