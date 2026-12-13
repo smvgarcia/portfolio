@@ -8,7 +8,7 @@
 
 ## **Problem.** 
 
-After Gen3's docs moved to a new deployment, much of [docs.gen3.org](docs.gen3.org) was still out-of-date or was missing topic coverage that had never been written, and the site had no clear role beyond repeating highlights from the repo docs. Repeating content is risky: the same information must be maintained in two places, and when something changes, one copy gets updated while the other inevitably is forgotten and goes stale.  
+After Gen3's docs moved to a new deployment, much of [docs.gen3.org](docs.gen3.org) was still out-of-date or was missing topic coverage that had never been written. The site had no clear role beyond repeating highlights from the repo docs. Repeating content is risky: the same information must be maintained in two places, and when something changes, one copy gets updated while the other inevitably is forgotten and goes stale.  
 
 ## **Audience.** 
 
