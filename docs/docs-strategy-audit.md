@@ -8,7 +8,7 @@
 
 ## **Problem.** 
 
-After Gen3's docs moved to a new deployment, much of [docs.gen3.org](docs.gen3.org) was still out-of-date or had never been written, and the site had no clear role beyond repeating the repo docs. Repeating them is risky: the same information has to be maintained in two places, and when something changes, one copy gets updated while the other goes stale.  
+After Gen3's docs moved to a new deployment, much of [docs.gen3.org](docs.gen3.org) was still out-of-date or was missing topic coverage that had never been written, and the site had no clear role beyond repeating highlights from the repo docs. Repeating content is risky: the same information must be maintained in two places, and when something changes, one copy gets updated while the other inevitably is forgotten and goes stale.  
 
 ## **Audience.** 
 
@@ -16,7 +16,14 @@ The CTDS team that maintains Gen3's docs, and the operators and developers the d
 
 ## **What I did.** 
 
-I defined what the site should be for: an organizing layer that explains how Gen3 works to meet a specific need. Each page should explain how the services work together to accomplish a goal, such as search or downloads; configure it at a basic level; flag the gotchas and prerequisites; and link to the repo docs for depth. I set the priorities: get operators to a working basic commons first, then feature configuration, then a basic mesh. Operators are the primary audience, then developers, then users.
+I defined what the site should be for: an organizing layer that explains how Gen3 works to meet a specific need. Each page should do one or more of these:   
+
+* explain how the services work together to accomplish a goal, such as search or downloads  
+* configure it at a basic level  
+* flag the gotchas and prerequisites  
+* link to the repo docs for depth.
+
+Operators are the primary audience, then developers, then users. I set the priorities for technical progression: first, get operators to a working basic commons, then feature configuration in the commons, then a basic mesh. 
 
 ## **AI use.** 
 
