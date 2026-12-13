@@ -8,9 +8,9 @@
 
 ## **Problem.** 
 
-A colleague found that the default image tag for ssjdispatcher was still `2022.08`, fixed it in [PR #761](https://github.com/uc-cdis/gen3-helm/pull/761), and flagged it to the repo's owners. That raised a question: was the same drift in Gen3's other Helm sub-charts? Default tags drift for predictable reasons. Emergency fixes tend to stay in place after the emergency, and new services often start on development tags. But checking each tag by hand would have been slow and error-prone.
+A colleague found that the default image tag for ssjdispatcher was still `2022.08` (4 years old), fixed it in [PR #761](https://github.com/uc-cdis/gen3-helm/pull/761), and flagged it to the repo's owners. That raised my concerns: was the same drift in Gen3's other Helm sub-charts? Default tags drift from master/main for predictable reasons: for example, emergency fixes tend to stay in place after the emergency, and new services often start on development tags. But, checking each tag by hand would have been slow and error-prone.
 
-There is a second risk in the `values.yaml`: when Helm parses it, an unquoted version number becomes a float, so `2026.10` becomes `2026.1`
+Beyond drifted image tags, there is a second risk in the `values.yaml`: when Helm parses it, an unquoted version number becomes a float, so `2026.10` becomes `2026.1`
 
 ## **Audience.** 
 
@@ -20,7 +20,7 @@ The CTDS team, and Gen3 community members who audit their own Helm charts.
 
 I knew the structure of the `values.yaml` files well enough to know the tags could be pulled out programmatically, but not how to write that code quickly, so I used Claude to work out an approach. In about two hours of interactive building, an early version of the tool pulled out every default tag. It also showed that many tags aren't dates. The metadata-service tag, for example, gave no sign that its image was three years old ([PR #763](https://github.com/uc-cdis/gen3-helm/pull/763)). To learn each image's real age, the tool would have to look it up.
 
-From there, I wrote the functional specs for a Python CLI audit suite and built it with Claude. It scans every service chart's `values.yaml`, flags unquoted tags that Helm could misread, and checks each image's registry, such as Quay, for when its default tag was last pushed. The README also serves as the CLI reference doc, covering options and exit codes. Because a report only helps if people see it, I also had Claude add options to run the audit weekly, through cron or a Kubernetes CronJob, and post the results to Slack. The message logic is covered by the test suite, but the scheduling and Slack posting haven't been tested live yet.  
+From there, I wrote the functional specs for a Python CLI audit suite and built it with Claude. It scans every service chart's `values.yaml`, flags unquoted tags that Helm could misread, and checks each image's registry, such as Quay, for when its default tag was last pushed. The README also serves as the CLI reference doc, covering options and exit codes. Because a report only helps if people see it, I also had Claude add options to run the audit weekly, through cron or a Kubernetes CronJob, and post the results to Slack. The notifications logic is covered by the test suite, but the scheduling and Slack posting haven't been tested live yet.  
 
 The team expected the tags to stay fixed once they were moved to main/master and were reluctant to add to the burden of code maintenance, so the tool wasn't merged into `gen3-helm`. Because emergency fixes and new services tend to reintroduce non-standard tags, I moved it to a standalone repo for use in future audits by CTDS and the wider Gen3 community. Outside `gen3-helm`, the tool no longer falls under the Gen3 team's security review, so I had Claude review and harden it: download size limits to guard against resource exhaustion, a lock file that pins exact package versions and verifies each download for the scheduled report, Dependabot, CI, and a `SECURITY.md` that explains how to report problems privately. (However, the tool has not had an independent security review.)  
 
